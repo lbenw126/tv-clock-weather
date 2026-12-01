@@ -1,0 +1,19 @@
+# 编译产物
+*.apk
+*.dex
+*.class
+*.jks
+R.java
+
+# 临时目录
+build/
+.tvclock-build/
+
+# 预览图（非运行必需，可按需保留）
+layout_preview_*.png
+
+# 系统 / 编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/
